@@ -1,0 +1,836 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nadia Safitri ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --pink:#e9a4bb;
+  --dark:#713e56;
+  --light:#fff5f7;
+  --rose:#c96b8b;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'Poppins',sans-serif;
+  background:#fff3f6;
+  color:var(--dark);
+  overflow-x:hidden;
+}
+
+button { font-family:inherit; }
+
+section { padding:75px 20px; }
+
+.serif { font-family:'Playfair Display',serif; }
+
+.stars {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:0;
+}
+
+.star {
+  position:absolute;
+  color:white;
+  animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity:.2;transform:scale(.7);}
+  to {opacity:1;transform:scale(1.3);}
+}
+
+/* OPENING */
+
+.opening {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 20% 20%,#ffffff 0,transparent 25%),
+    linear-gradient(145deg,#ffe3ec,#f5c4d4,#fff1f4);
+  position:relative;
+  overflow:hidden;
+}
+
+.opening-content {
+  position:relative;
+  z-index:2;
+  padding:30px 18px;
+}
+
+.top-label {
+  letter-spacing:5px;
+  font-size:10px;
+  color:#a65d7b;
+  margin-bottom:25px;
+}
+
+.main-flower {
+  font-size:70px;
+  animation:float 3s ease-in-out infinite;
+  display:inline-block;
+}
+
+@keyframes float {
+  50% {transform:translateY(-15px) rotate(5deg);}
+}
+
+.opening h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,9vw,65px);
+  line-height:1.2;
+  color:#a94f74;
+  margin:22px 0;
+}
+
+.opening h1 span {
+  display:block;
+  font-style:italic;
+  color:#d17c9b;
+}
+
+.opening p {
+  font-size:13px;
+  line-height:2;
+  color:#87536a;
+}
+
+.primary-btn {
+  margin-top:30px;
+  border:none;
+  padding:15px 30px;
+  border-radius:40px;
+  background:#bd6688;
+  color:white;
+  cursor:pointer;
+  box-shadow:0 8px 25px #d99bb4;
+  transition:.3s;
+}
+
+.primary-btn:hover {
+  transform:translateY(-4px);
+  background:#a64d72;
+}
+
+.decor {
+  position:absolute;
+  font-size:30px;
+  opacity:.65;
+}
+
+.d1 {top:12%;left:8%;}
+.d2 {bottom:15%;right:8%;}
+.d3 {top:20%;right:12%;}
+.d4 {bottom:12%;left:10%;}
+
+/* INTRO */
+
+.intro {
+  text-align:center;
+  background:#fff8fa;
+}
+
+.small-title {
+  font-size:10px;
+  letter-spacing:4px;
+  color:#c77996;
+  margin-bottom:20px;
+}
+
+.intro h2 {
+  font-size:36px;
+  line-height:1.4;
+  margin-bottom:20px;
+}
+
+.intro h2 span {
+  color:#d27a9b;
+  font-style:italic;
+}
+
+.intro p {
+  max-width:450px;
+  margin:auto;
+  font-size:13px;
+  line-height:2.1;
+  color:#8b6373;
+}
+
+/* LETTER */
+
+.letter-section {
+  text-align:center;
+  background:linear-gradient(180deg,#fff8fa,#fce5ed);
+}
+
+.letter-section h2 {
+  font-size:35px;
+  margin-bottom:15px;
+}
+
+.letter-section .desc {
+  font-size:12px;
+  margin-bottom:40px;
+}
+
+.envelope-wrap {
+  display:flex;
+  justify-content:center;
+  padding:30px 0;
+}
+
+.envelope {
+  width:260px;
+  height:170px;
+  position:relative;
+  background:#d78ca8;
+  border-radius:5px;
+  cursor:pointer;
+  box-shadow:0 15px 35px #d9a3b7;
+  transition:transform .3s;
+}
+
+.envelope:hover {transform:translateY(-7px);}
+
+.envelope:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#e7a8be;
+  clip-path:polygon(0 0,50% 58%,100% 0);
+  z-index:3;
+  transition:.7s;
+  transform-origin:top;
+}
+
+.envelope.open:before {
+  transform:rotateX(180deg);
+}
+
+.envelope:after {
+  content:"♡";
+  position:absolute;
+  z-index:4;
+  color:white;
+  font-size:30px;
+  top:65px;
+  left:115px;
+}
+
+.envelope .paper {
+  position:absolute;
+  background:#fffafa;
+  width:85%;
+  height:125px;
+  left:7.5%;
+  bottom:8px;
+  border-radius:5px;
+  padding:20px 10px;
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  color:#bd6688;
+  z-index:2;
+  transition:.7s;
+}
+
+.envelope.open .paper {
+  transform:translateY(-105px);
+}
+
+.envelope-front {
+  position:absolute;
+  inset:0;
+  background:#dc9bb2;
+  clip-path:polygon(0 0,50% 65%,100% 0,100% 100%,0 100%);
+  z-index:2;
+}
+
+/* MESSAGE */
+
+.message {
+  display:none;
+  max-width:550px;
+  margin:35px auto 0;
+  padding:30px 23px;
+  text-align:left;
+  background:white;
+  border:1px solid #f2d4df;
+  border-radius:15px;
+  box-shadow:0 15px 35px #e7c6d2;
+  animation:show .8s ease;
+}
+
+@keyframes show {
+  from {opacity:0;transform:translateY(25px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.message h3 {
+  font-family:'Playfair Display',serif;
+  font-size:27px;
+  text-align:center;
+  color:#c36c8d;
+  margin-bottom:25px;
+}
+
+.message p {
+  font-size:13px;
+  line-height:2.1;
+  margin-bottom:18px;
+}
+
+.sign {
+  text-align:right;
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  color:#c36c8d;
+  margin-top:25px;
+}
+
+/* MEMORIES */
+
+.memories {
+  background:#fff8fa;
+  text-align:center;
+}
+
+.memories h2 {
+  font-size:35px;
+  margin-bottom:15px;
+}
+
+.memories .desc {
+  font-size:12px;
+  margin-bottom:35px;
+}
+
+.memory-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  max-width:500px;
+  margin:auto;
+}
+
+.memory-box {
+  min-height:165px;
+  padding:15px;
+  background:#f8e1e9;
+  border:7px solid white;
+  box-shadow:0 6px 18px #e7c7d2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+
+.memory-box:nth-child(even) {
+  transform:translateY(12px);
+}
+
+.memory-box .emoji {font-size:38px;}
+
+.memory-box p {
+  font-size:11px;
+  line-height:1.6;
+}
+
+/* WISHES */
+
+.wishes {
+  text-align:center;
+  background:linear-gradient(135deg,#f9d9e5,#fff0f5);
+}
+
+.wishes h2 {
+  font-size:35px;
+  margin-bottom:30px;
+}
+
+.wish-card {
+  background:rgba(255,255,255,.8);
+  max-width:420px;
+  padding:30px 20px;
+  margin:15px auto;
+  border-radius:15px;
+  box-shadow:0 8px 25px #e8c4d1;
+}
+
+.wish-card .emoji {
+  font-size:30px;
+  margin-bottom:12px;
+}
+
+.wish-card h3 {
+  font-family:'Playfair Display',serif;
+  margin-bottom:10px;
+  color:#bd6688;
+}
+
+.wish-card p {
+  font-size:12px;
+  line-height:2;
+}
+
+/* ENDING */
+
+.ending {
+  text-align:center;
+  background:#fff8fa;
+  padding:90px 20px;
+}
+
+.ending .big-heart {
+  font-size:60px;
+  animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform:scale(1.2);}
+}
+
+.ending h2 {
+  font-size:38px;
+  margin:20px 0;
+}
+
+.ending p {
+  font-size:13px;
+  line-height:2;
+  max-width:430px;
+  margin:auto;
+}
+
+footer {
+  padding:25px;
+  text-align:center;
+  background:#f8dce6;
+  font-size:11px;
+  color:#925b72;
+}
+
+/* PETALS */
+
+.petal {
+  position:fixed;
+  top:-30px;
+  z-index:5;
+  pointer-events:none;
+  animation:fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform:translateY(110vh) rotate(600deg);
+    opacity:0;
+  }
+}
+
+@media(max-width:400px) {
+  .opening h1 {font-size:38px;}
+  .memory-box {min-height:145px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<!-- OPENING -->
+
+<section class="opening" id="home">
+
+  <span class="decor d1">🌸</span>
+  <span class="decor d2">🌷</span>
+  <span class="decor d3">✨</span>
+  <span class="decor d4">♡</span>
+
+  <div class="opening-content">
+
+    <div class="top-label">
+      A LITTLE BIRTHDAY SURPRISE
+    </div>
+
+    <div class="main-flower">💐</div>
+
+    <h1>
+      Happy Birthday
+      <span>Nadia Safitri ♡</span>
+    </h1>
+
+    <p>
+      For someone who makes ordinary days<br>
+      feel a little more special.
+    </p>
+
+    <button class="primary-btn"
+      onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">
+      Discover Your Surprise ♡
+    </button>
+
+  </div>
+</section>
+
+<!-- INTRO -->
+
+<section class="intro" id="intro">
+
+  <div class="small-title">A SPECIAL DAY FOR YOU</div>
+
+  <h2 class="serif">
+    To My <span>Favorite Person</span>
+  </h2>
+
+  <p>
+    Hari ini bukan sekadar hari biasa.
+    Hari ini adalah hari ketika seseorang
+    yang begitu istimewa dilahirkan ke dunia.
+    Seseorang yang kehadirannya punya
+    cerita tersendiri dalam hidup aku.
+
+    <br><br>
+
+    Nadia, this little surprise is just for you. ♡
+  </p>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="letter-section">
+
+  <div class="small-title">A LETTER FROM MY HEART</div>
+
+  <h2 class="serif">A Little Letter For You 💌</h2>
+
+  <p class="desc">
+    Sentuh amplop di bawah untuk membuka suratmu.
+  </p>
+
+  <div class="envelope-wrap">
+
+    <div class="envelope" id="envelope"
+      onclick="openLetter()">
+
+      <div class="paper">
+        <div>Dear Nadia Safitri,</div>
+        <div style="font-size:28px;margin-top:10px">♡</div>
+      </div>
+
+      <div class="envelope-front"></div>
+
+    </div>
+
+  </div>
+
+  <div class="message" id="message">
+
+    <h3>Dear Nadia Safitri ♡</h3>
+
+    <p>
+      Happy birthday yaa, Nadia,
+      manusia favoritku! 🥳❤️🌷
+    </p>
+
+    <p>
+      Akhirnya hari yang spesial ini datang juga.
+      Hari di mana seseorang yang begitu istimewa
+      merayakan bertambahnya usia.
+      Aku harap hari ini membawa banyak senyum
+      dan kebahagiaan untuk kamu.
+    </p>
+
+    <p>
+      Semoga di umur yang baru ini, semua doa
+      yang selama ini kamu simpan bisa satu per satu
+      menjadi kenyataan. Semoga langkah kamu
+      selalu dimudahkan, kesehatan selalu menyertai,
+      dan kebahagiaan nggak pernah jauh dari kamu.
+    </p>
+
+    <p>
+      Aku juga mau bilang kalau aku senang
+      kita bisa kembali dekat seperti sekarang.
+      Bisa saling cerita, saling bertanya kabar,
+      dan berbagi hal-hal kecil lagi.
+      Ternyata hal sederhana seperti itu
+      bisa menjadi sesuatu yang begitu berarti.
+    </p>
+
+    <p>
+      Aku memang nggak selalu pandai
+      mengungkapkan perasaan lewat kata-kata.
+      Tapi aku ingin kamu tahu bahwa kehadiran
+      kamu punya tempat tersendiri di hati aku.
+    </p>
+
+    <p>
+      Aku nggak berharap semuanya harus sempurna.
+      Aku hanya berharap kita bisa saling memahami,
+      belajar dari hal-hal sebelumnya, dan
+      menikmati setiap cerita yang kita jalani
+      tanpa harus terburu-buru.
+    </p>
+
+    <p>
+      Dan untuk manusia favoritku,
+      jangan pernah merasa sendirian dalam
+      mengejar apa yang kamu impikan.
+      Tetap semangat, tetap jadi diri sendiri,
+      dan jangan lupa memberi ruang untuk
+      diri kamu menikmati kebahagiaan.
+    </p>
+
+    <p>
+      If I could wish for one more thing today,
+      I hope life gives you countless reasons
+      to smile, not just today, but every day.
+    </p>
+
+    <p>
+      Sekali lagi, happy birthday, Nadia.
+      Terima kasih sudah hadir dan menjadi
+      bagian dari cerita indah yang aku punya.
+    </p>
+
+    <div class="sign">
+      With all my sincere wishes,<br>
+      Someone who cares about you. ♡
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section class="memories">
+
+  <div class="small-title">LITTLE THINGS MATTER</div>
+
+  <h2 class="serif">Little Things, Big Feelings ♡</h2>
+
+  <p class="desc">
+    Beberapa hal sederhana yang membuat cerita terasa indah.
+  </p>
+
+  <div class="memory-grid">
+
+    <div class="memory-box">
+      <div class="emoji">💬</div>
+      <p>Our little conversations</p>
+    </div>
+
+    <div class="memory-box">
+      <div class="emoji">🌷</div>
+      <p>Every little smile</p>
+    </div>
+
+    <div class="memory-box">
+      <div class="emoji">✨</div>
+      <p>Beautiful little moments</p>
+    </div>
+
+    <div class="memory-box">
+      <div class="emoji">❤️</div>
+      <p>A story worth appreciating</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WISHES -->
+
+<section class="wishes">
+
+  <div class="small-title">MY WISHES FOR YOU</div>
+
+  <h2 class="serif">I Wish You... ♡</h2>
+
+  <div class="wish-card">
+    <div class="emoji">🌸</div>
+    <h3>Endless Happiness</h3>
+    <p>
+      Semoga kamu selalu menemukan
+      alasan untuk tersenyum setiap hari.
+    </p>
+  </div>
+
+  <div class="wish-card">
+    <div class="emoji">🦋</div>
+    <h3>Beautiful Dreams</h3>
+    <p>
+      Semoga semua impian kamu
+      bisa menjadi kenyataan.
+    </p>
+  </div>
+
+  <div class="wish-card">
+    <div class="emoji">💗</div>
+    <h3>Pure Love</h3>
+    <p>
+      Semoga kamu selalu dikelilingi
+      orang-orang yang tulus menyayangimu.
+    </p>
+  </div>
+
+</section>
+
+<!-- ENDING -->
+
+<section class="ending">
+
+  <div class="big-heart">❤️</div>
+
+  <h2 class="serif">Once Again...</h2>
+
+  <p>
+    Happy birthday, Nadia Safitri,
+    manusia favoritku.
+
+    <br><br>
+
+    Semoga hari ini menjadi awal
+    dari banyak cerita indah yang
+    menunggu kamu di depan sana.
+
+    <br><br>
+
+    Stay happy, stay lovely,
+    and always be yourself.
+
+    <br><br>
+
+    <b>You deserve all the beautiful things in life.</b>
+  </p>
+
+  <div style="font-size:35px;margin-top:30px">
+    🌷 ✨ 💗
+  </div>
+
+</section>
+
+<footer>
+  Made with sincerity, especially for Nadia Safitri ♡
+  <br><br>
+  © A Little Birthday Surprise
+</footer>
+
+<script>
+
+// STAR BACKGROUND
+
+const stars = document.getElementById("stars");
+
+for(let i=0;i<35;i++) {
+  const star = document.createElement("span");
+  star.className = "star";
+  star.innerHTML = "✦";
+  star.style.left = Math.random()*100+"%";
+  star.style.top = Math.random()*100+"%";
+  star.style.fontSize = (8+Math.random()*12)+"px";
+  star.style.animationDelay = Math.random()*3+"s";
+  stars.appendChild(star);
+}
+
+// OPEN LETTER
+
+let opened = false;
+
+function openLetter() {
+
+  const envelope = document.getElementById("envelope");
+  const message = document.getElementById("message");
+
+  if(opened) return;
+
+  opened = true;
+
+  envelope.classList.add("open");
+
+  setTimeout(() => {
+    message.style.display = "block";
+
+    message.scrollIntoView({
+      behavior:"smooth",
+      block:"center"
+    });
+  },700);
+
+  confetti();
+}
+
+// FLOWER PETALS
+
+function createPetal() {
+
+  const petal = document.createElement("div");
+
+  petal.className = "petal";
+
+  const flowers = ["🌸","🌷","♡","💗","✨"];
+
+  petal.innerHTML =
+    flowers[Math.floor(Math.random()*flowers.length)];
+
+  petal.style.left = Math.random()*100+"vw";
+  petal.style.fontSize = (12+Math.random()*15)+"px";
+  petal.style.animationDuration =
+    (5+Math.random()*5)+"s";
+
+  document.body.appendChild(petal);
+
+  setTimeout(()=>petal.remove(),10000);
+}
+
+setInterval(createPetal,900);
+
+// CONFETTI
+
+function confetti() {
+
+  for(let i=0;i<35;i++) {
+
+    const item = document.createElement("div");
+
+    item.className = "petal";
+    item.innerHTML = ["💗","✨","🌸","💕"][
+      Math.floor(Math.random()*4)
+    ];
+
+    item.style.left = Math.random()*100+"vw";
+    item.style.animationDuration =
+      (3+Math.random()*3)+"s";
+
+    document.body.appendChild(item);
+
+    setTimeout(()=>item.remove(),6000);
+  }
+}
+
+</script>
+
+</body>
+</html>
